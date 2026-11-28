@@ -23,3 +23,4 @@ Abrí `index.html` con doble clic, o en VS Code usá la extensión **Live Server
 - `index.html` — el sitio completo.
 - `logo.svg` — el símbolo de la marca.
 - `og.png` — la imagen que aparece al compartir el link.
+- `img/` — las fotos de los trabajos.
