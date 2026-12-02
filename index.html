@@ -91,6 +91,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(10,14,23,.85);backdrop-f
 .project:hover{border-color:var(--neon);transform:translateY(-4px)}
 .project img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#0F1422;border-bottom:1px solid var(--line)}
 .project .body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+@media(min-width:760px){.project.wide{grid-column:1/-1;flex-direction:row}.project.wide img{width:58%;flex:none;border-bottom:0;border-right:1px solid var(--line)}.project.wide .body{justify-content:center}}
 .project .tag{font-family:var(--mono);font-size:16px;color:var(--neon)}
 .project p{color:var(--muted);font-size:16px}
 .project .go{margin-top:auto;padding-top:8px;font-family:var(--mono);font-weight:700;font-size:16px}
@@ -184,6 +185,10 @@ footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44
 <h2 class="reveal">Mirá lo que ya hice.</h2>
 <p class="lead reveal">Tocá cualquiera para verla funcionando.</p>
 <div class="work">
+<a class="project wide reveal" href="https://jeftoony-lgtm.github.io/padel-demo/" target="_blank" rel="noopener">
+<img src="img/padel.webp" alt="Página de un club de pádel con inscripción a torneos" loading="lazy" width="1200" height="750">
+<div class="body"><span class="tag">club de pádel · demo</span><h3>Tu Club · Pádel</h3><p>Inscripción a torneos, grupos y cuadro armados solos, resultados en vivo, Modo TV, galería de fotos y reserva de canchas. El club maneja todo desde su panel.</p><span class="go">Ver demo →</span></div>
+</a>
 <a class="project reveal" href="https://kivominimarket.run.place/" target="_blank" rel="noopener">
 <img src="img/kivo.webp" alt="Página de Kivo Mini Market" loading="lazy" width="1200" height="750">
 <div class="body"><span class="tag">minimarket · Solymar</span><h3>Kivo Mini Market</h3><p>Tienda animada con carrito que manda el pedido por WhatsApp, ruleta de promociones y asistente de compras con IA.</p><span class="go">Ver en vivo →</span></div>
